@@ -1,0 +1,196 @@
+/* ============================= */
+/* Container */
+/* ============================= */
+.book-job-container {
+  max-width: 500px;
+  margin: auto;
+  font-family: Arial, sans-serif;
+  position: relative;
+  pointer-events: auto;
+  z-index: 500;
+  padding: 20px;
+  min-height: 100vh;
+}
+
+/* ============================= */
+/* Form */
+/* ============================= */
+form {
+  pointer-events: auto !important;
+  background-color: transparent;
+  position: relative;
+  z-index: 10;
+}
+
+form.form-wrapper {
+  pointer-events: auto !important;
+  z-index: 100 !important;
+  position: relative;
+  border-radius: 10px;
+}
+
+/* ============================= */
+/* Title */
+/* ============================= */
+h1 {
+  text-align: center;
+  color: #ED1C24;
+  font-weight: bold;
+}
+
+/* ============================= */
+/* Labels */
+/* ============================= */
+label {
+  font-size: 12px;
+  font-weight: bold;
+  color: #ED1C24;
+  display: block;
+  margin-top: 15px;
+  font-style: italic;
+}
+
+/* ============================= */
+/* Search Box */
+/* ============================= */
+.search-box {
+  display: flex;
+  gap: 8px;
+  position: relative;
+  z-index: 30;
+  pointer-events: auto !important;
+  border-radius: 8px;
+}
+
+.search-box input {
+  flex: 1;
+  padding: 8px 12px;
+  border: 1px solid #ED1C24;
+  border-radius: 4px;
+  position: relative;
+  z-index: 30;
+  background-color: #ffffff !important;
+  color: #000000 !important;
+  pointer-events: auto !important;
+  font-size: 14px;
+  outline: none;
+}
+
+.search-box input:focus {
+  outline: 2px solid #ED1C24;
+  outline-offset: 1px;
+}
+
+.search-box button {
+  padding: 8px 15px;
+  background: #ED1C24;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  z-index: 30;
+  pointer-events: auto !important;
+  font-size: 16px;
+}
+
+/* ============================= */
+/* Car Wrapper */
+/* ============================= */
+.car-wrapper {
+  border: 1px solid #ED1C24;
+  padding: 20px;
+  margin-top: 20px;
+  position: relative;
+  z-index: 1; /* keep SVG below form controls */
+  border-radius: 10px;
+  min-height: 400px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* ============================= */
+/* SVG */
+/* ============================= */
+.car-svg {
+  width: 100%;
+  height: 350px;
+  display: block;
+  fill: none;               /* default fill NONE so paths don't render black */
+}
+
+/* make each <g id="..."> clearly actionable */
+.car-svg g[id] { cursor: pointer; }
+
+/* selected visual state (toggled by TS via class "selected") */
+.car-svg g.selected * {
+  stroke: #0088ff !important;
+  fill: rgba(100, 150, 255, 0.2) !important;
+}
+
+/* Disable pointer events for entire SVG to avoid accidental captures, then re-enable for specific parts */
+svg {
+  pointer-events: none;
+}
+
+/* Enable clicks ONLY on actual car parts */
+svg #tyre-front-left,
+svg #tyre-front-right,
+svg #tyre-rear-left,
+svg #tyre-rare-right,
+svg #bonnet,
+svg #door-left,
+svg #doors-right,
+svg #windows-left,
+svg #windows-right,
+svg #frontbumper,
+svg #rare-bumper {
+  pointer-events: all;
+  cursor: pointer;
+}
+
+/* ============================= */
+/* Form Elements */
+/* ============================= */
+textarea,
+select,
+input {
+  width: 100%;
+  padding: 8px 12px;
+  border: 1px solid #ED1C24;
+  border-radius: 4px;
+  margin-top: 5px;
+  position: relative;
+  z-index: 25;
+  pointer-events: auto !important;
+  background-color: #ffffff !important;
+  color: #000000 !important;
+  font-size: 14px;
+  font-family: Arial, sans-serif;
+  box-sizing: border-box;
+}
+
+input:focus,
+textarea:focus,
+select:focus {
+  outline: 2px solid #ED1C24;
+  outline-offset: 2px;
+  background-color: #fffacd !important;
+}
+
+/* ============================= */
+/* Submit Button */
+/* ============================= */
+.submit-btn {
+  width: 100%;
+  margin-top: 20px;
+  background: #ED1C24;
+  color: white;
+  padding: 10px;
+  border: none;
+  border-radius: 5px;
+  font-weight: bold;
+  cursor: pointer;
+  position: relative;
+  z-index: 2;
+}

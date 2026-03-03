@@ -1,1 +1,18 @@
-/* You can add global styles to this file, and also import other style files */
+/* Global styles and resets */
+html, body {
+	margin: 0;
+	padding: 0;
+	height: 100%;
+}
+
+app-root {
+	display: block;
+}
+
+/* You can add other global styles to this file, and also import other style files */
+
+html, body { height: 100%; }
+body { margin: 0; font-family: Roboto, "Helvetica Neue", sans-serif; }
+
+/* prevent page content being hidden under fixed footer */
+body { padding-bottom: 70px; }

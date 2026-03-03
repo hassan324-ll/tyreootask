@@ -1,0 +1,206 @@
+<div class="book-job-container">
+  <h1>BOOK A JOB</h1>
+
+  <form [formGroup]="jobForm" (ngSubmit)="submit()" class="form-wrapper">
+
+    <!-- Registration -->
+    <label>REGISTRATION:</label>
+    <div class="search-box">
+      <input type="text" placeholder="Search for a Registration" formControlName="registration" (click)="onInputClick($event)">
+      <button type="button">
+        🔍
+      </button>
+    </div>
+
+    <p><strong>MAKE:</strong> UNKNOWN MAKE</p>
+    <p><strong>MODEL:</strong> UNKNOWN MODEL</p>
+
+    <label>SELECT AREAS AFFECTED:</label>
+
+    <!-- SVG Wrapper -->
+    <div class="car-wrapper">
+      <!-- SVG Image -->
+     <svg viewBox="0 0 498 317" xmlns="http://www.w3.org/2000/svg" class="car-svg">
+<g id="Group 170 1" clip-path="url(#clip0_1_3)">
+<g id="Clip path group">
+<mask id="mask0_1_3" style="mask-type:luminance" maskUnits="userSpaceOnUse" x="-167" y="-535" width="835" height="1432">
+<g id="clip0_0_1">
+<path id="Vector_2" d="M667.5 -534.5H-166.5V896.5H667.5V-534.5Z" fill="white"/>
+</g>
+</mask>
+<g mask="url(#mask0_1_3)">
+<g id="Book a Job - iPad Pro 11&#34;">
+<path id="Vector_3" d="M667.5 -534.5H-166.5V896.5H667.5V-534.5Z" fill="white"/>
+<g id="Frame 176">
+<g id="Frame 156">
+<g id="Frame 156_2">
+<g id="Frame 167">
+<g id="Frame 159">
+<path id="Vector_4" d="M502.5 -9H-4.5C-6.98528 -9 -9 -6.98528 -9 -4.5V321.131C-9 323.616 -6.98528 325.631 -4.5 325.631H502.5C504.985 325.631 507 323.616 507 321.131V-4.5C507 -6.98528 504.985 -9 502.5 -9Z" stroke="#ED1C24"/>
+<g id="Group 170">
+<g id="car-body">
+<path id="Vector_11" d="M396.228 16.3626C403.081 16.3626 427.593 15.356 432.502 20.2593V22.9058C431.255 22.9058 424.402 21.9641 424.402 25.6984C424.402 31.7708 434.835 32.7287 434.835 32.7287V44.7434C434.835 46.3021 432.648 48.494 425.649 58.9338C418.65 69.3737 348.905 76.2578 348.905 76.2578C348.905 76.2578 316.681 93.5818 295.036 104.655C273.392 115.728 245.218 113.861 232.613 113.861H175.796C169.105 113.861 165.363 113.081 158.056 110.435C102.632 89.2143 94.6937 79.8623 92.6685 79.8623H83.1747C78.8166 79.8623 78.3468 76.7449 78.3468 75.0239C78.3468 73.3028 78.9624 51.7737 78.9624 51.7737C78.9624 51.7737 72.1094 48.0231 72.1094 37.4534C72.1094 26.8837 82.5429 20.2593 91.097 20.2593H121.766V25.6984C121.766 41.6748 134.694 54.6313 150.636 54.6313C166.578 54.6313 179.506 41.6748 179.506 25.6984V16.3464H339.379V25.6984C339.379 41.5124 352.177 54.339 367.957 54.339C383.737 54.339 396.536 41.5124 396.536 25.6984L396.212 16.3464L396.228 16.3626Z" stroke="#ED1C24" stroke-linecap="round" stroke-linejoin="round"/>
+<path id="Vector_12" d="M92.668 79.8622H103.409C103.409 79.8622 147.784 102.171 151.672 104.038C155.561 105.905 165.33 110.662 172.215 110.662H245.428C257.563 110.662 275.254 106.067 282.593 102.625C282.593 102.625 323.145 84.0674 332.331 76.2578H348.904" stroke="#ED1C24" stroke-miterlimit="10"/>
+<path id="Vector_13" d="M396.228 300.268C403.081 300.268 427.593 301.275 432.502 296.372V293.725C431.255 293.725 424.402 294.667 424.402 290.932C424.402 284.86 434.835 283.902 434.835 283.902V271.887C434.835 270.329 432.648 268.137 425.649 257.697C418.65 247.257 348.905 240.373 348.905 240.373C348.905 240.373 316.681 223.049 295.036 211.976C273.392 200.903 245.218 202.77 232.613 202.77H175.796C169.105 202.77 165.363 203.549 158.056 206.196C102.632 227.417 94.6937 236.769 92.6685 236.769H83.1747C78.8166 236.769 78.3468 239.886 78.3468 241.607C78.3468 243.328 78.9624 264.857 78.9624 264.857C78.9624 264.857 72.1094 268.608 72.1094 279.177C72.1094 289.747 82.5429 296.372 91.097 296.372H121.766V290.932C121.766 274.956 134.694 262 150.636 262C166.578 262 179.506 274.956 179.506 290.932V300.285H339.379V290.932C339.379 275.118 352.177 262.292 367.957 262.292C383.737 262.292 396.536 275.118 396.536 290.932L396.212 300.285L396.228 300.268Z" stroke="#ED1C24" stroke-linecap="round" stroke-linejoin="round"/>
+<path id="Vector_14" d="M92.668 236.785H103.409C103.409 236.785 147.784 214.476 151.672 212.609C155.561 210.742 165.33 205.985 172.215 205.985H245.428C257.563 205.985 275.254 210.58 282.593 214.022C282.593 214.022 323.145 232.58 332.331 240.389H348.904" stroke="#ED1C24" stroke-miterlimit="10"/>
+</g>
+<g id="windows-left" (click)="togglePart($event.currentTarget, 'windows-left')">
+<path id="Vector_15" d="M170.822 105.402L159.384 76.8584H141.06C135.811 76.8584 132.069 82.1189 137.674 85.7558C143.28 89.3927 170.838 105.418 170.838 105.418L170.822 105.402Z" stroke="#ED1C24" stroke-miterlimit="10"/>
+<path id="Vector_16" d="M230.474 104.752H180.623C179.343 104.752 178.047 104.639 177.123 102.057C176.2 99.4755 169.655 81.2261 169.655 79.846V76.8423H234.329L230.474 104.736V104.752Z" stroke="#ED1C24" stroke-miterlimit="10"/>
+<path id="Vector_17" d="M245.654 76.8584H314.897C314.897 76.8584 274.151 104.752 246.836 104.752H237.958L245.67 76.8584H245.654Z" stroke="#ED1C24" stroke-miterlimit="10"/>
+</g>
+<g id="windows-right" (click)="togglePart($event.currentTarget, 'windows-right')">
+<path id="Vector_18" d="M170.822 211.229L159.384 239.772H141.06C135.811 239.772 132.069 234.512 137.674 230.875C143.28 227.238 170.838 211.213 170.838 211.213L170.822 211.229Z" stroke="#ED1C24" stroke-miterlimit="10"/>
+<path id="Vector_19" d="M230.474 211.878H180.623C179.343 211.878 178.047 211.992 177.123 214.574C176.2 217.155 169.655 235.405 169.655 236.785V239.788H234.329L230.474 211.895V211.878Z" stroke="#ED1C24" stroke-miterlimit="10"/>
+<path id="Vector_20" d="M245.654 239.789H314.897C314.897 239.789 274.151 211.895 246.836 211.895H237.958L245.67 239.789H245.654Z" stroke="#ED1C24" stroke-miterlimit="10"/>
+</g>
+<g id="door-mirrors">
+<path id="Vector_21" d="M301.209 85.3012C301.209 85.3012 295.571 84.944 295.571 80.9012V76.8584" stroke="#ED1C24" stroke-miterlimit="10"/>
+<path id="Vector_22" d="M301.209 231.33C301.209 231.33 295.571 231.687 295.571 235.73V239.772" stroke="#ED1C24" stroke-miterlimit="10"/>
+</g>
+<g id="door-left" (click)="togglePart($event.currentTarget, 'door-left')">
+<path id="Vector_5" d="M326.548 27.241C326.548 24.01 323.94 21.396 320.716 21.396H186.149C184.141 21.396 182.504 23.0358 182.504 25.0491V31.3325C182.504 37.5347 179.118 43.6071 172.929 49.3547C166.741 55.1023 160.195 58.7229 160.195 63.5126V69.7148C160.195 70.8838 175.376 107.967 175.376 107.967H240.18C255.004 107.967 279.759 103.892 305.681 87.0388C323.308 76.2742 326.548 71.1274 326.548 65.8668V27.2573V27.241Z" stroke="#ED1C24" stroke-miterlimit="10"/>
+<path id="Vector_2_2" d="M233.276 107.967C233.276 107.967 240.162 76.1606 240.858 72.2964C241.555 68.4322 240.858 21.396 240.858 21.396" stroke="#ED1C24" stroke-miterlimit="10"/>
+<path id="Vector_3_2" d="M234.331 76.8584H245.655" stroke="#ED1C24" stroke-miterlimit="10"/>
+<path id="Vector_4_2" d="M159.369 76.8584H169.64" stroke="#ED1C24" stroke-miterlimit="10"/>
+</g>
+<g id="doors-right" (click)="togglePart($event.currentTarget, 'doors-right')">
+<path id="Vector_23" d="M326.548 289.39C326.548 292.621 323.94 295.235 320.716 295.235H186.149C184.141 295.235 182.504 293.595 182.504 291.582V285.298C182.504 279.096 179.118 273.024 172.929 267.276C166.741 261.528 160.195 257.908 160.195 253.118V246.916C160.195 245.747 175.376 208.664 175.376 208.664H240.18C255.004 208.664 279.759 212.739 305.681 229.592C323.308 240.357 326.548 245.503 326.548 250.764V289.374V289.39Z" stroke="#ED1C24" stroke-miterlimit="10"/>
+<path id="Vector_24" d="M233.276 208.68C233.276 208.68 240.162 240.487 240.858 244.351C241.555 248.215 240.858 295.251 240.858 295.251" stroke="#ED1C24" stroke-miterlimit="10"/>
+<path id="Vector_25" d="M234.331 239.789H245.655" stroke="#ED1C24" stroke-miterlimit="10"/>
+<path id="Vector_26" d="M159.369 239.789H169.64" stroke="#ED1C24" stroke-miterlimit="10"/>
+</g>
+<g id="bonnet" (click)="togglePart($event.currentTarget, 'bonnet')">
+<path id="Vector_33" d="M433.346 47.8284C433.346 47.8284 415.784 48.1856 416.156 47.8284C416.529 47.4712 413.516 59.1125 407.132 60.8335C400.749 62.5546 380.352 67.8475 345.017 70.0394L334.681 76.2741" stroke="#ED1C24" stroke-miterlimit="10"/>
+<path id="Vector_34" d="M433.346 268.819C433.346 268.819 415.784 268.462 416.156 268.819C416.529 269.176 413.516 257.535 407.132 255.814C400.749 254.093 380.352 248.8 345.017 246.608L334.681 240.373" stroke="#ED1C24" stroke-miterlimit="10"/>
+<path id="Vector_35" d="M338.245 93.9067C338.245 93.9067 341.275 91.52 345.244 91.52C349.213 91.52 351.174 92.7053 351.174 92.7053C351.174 92.7053 394.998 95.027 408.542 95.9687C422.086 96.9104 428.842 112.351 428.842 124.755V158.316" stroke="#ED1C24" stroke-miterlimit="10"/>
+<path id="Vector_36" d="M338.245 222.724C338.245 222.724 341.275 225.111 345.244 225.111C349.213 225.111 351.174 223.926 351.174 223.926C351.174 223.926 394.998 221.604 408.542 220.662C422.086 219.721 428.842 204.28 428.842 191.876V158.315" stroke="#ED1C24" stroke-miterlimit="10"/>
+</g>
+<g id="front-lights">
+<path id="Vector_37" d="M432.502 22.9058V32.3552" stroke="#ED1C24" stroke-linecap="round" stroke-linejoin="round"/>
+<path id="Vector_38" d="M432.502 293.725V284.292" stroke="#ED1C24" stroke-linecap="round" stroke-linejoin="round"/>
+<path id="Vector_39" d="M425.649 58.9502L408.541 60.2491" stroke="#ED1C24" stroke-miterlimit="10"/>
+<path id="Vector_40" d="M443.081 91.52C444.296 92.7377 444.798 93.0137 444.798 95.1894V123.814C444.798 127.24 441.445 129.594 436.244 125.454C431.044 121.313 428.856 120.696 428.856 116.946" stroke="#ED1C24" stroke-miterlimit="10"/>
+<path id="Vector_41" d="M425.649 257.681L408.541 256.382" stroke="#ED1C24" stroke-miterlimit="10"/>
+<path id="Vector_42" d="M443.081 225.111C444.296 223.894 444.798 223.618 444.798 221.442V192.818C444.798 189.392 441.445 187.037 436.244 191.178C431.044 195.318 428.856 195.935 428.856 199.685" stroke="#ED1C24" stroke-miterlimit="10"/>
+</g>
+<g id="rear-lights">
+<path id="Vector_50" d="M78.3457 75.0238H92.6675V65.136C92.6675 62.5382 91.7278 60.2002 87.5317 60.2002H78.7345" stroke="#ED1C24" stroke-miterlimit="10"/>
+<path id="Vector_51" d="M75.2363 93.9067V105.743" stroke="#ED1C24" stroke-linecap="round" stroke-linejoin="round"/>
+<path id="Vector_52" d="M61.0605 109.477V93.9067" stroke="#ED1C24" stroke-linecap="round" stroke-linejoin="round"/>
+<path id="Vector_53" d="M78.3457 241.607H92.6675V251.495C92.6675 254.093 91.7278 256.431 87.5317 256.431H78.7345" stroke="#ED1C24" stroke-miterlimit="10"/>
+<path id="Vector_54" d="M75.2363 222.724V210.904" stroke="#ED1C24" stroke-linecap="round" stroke-linejoin="round"/>
+<path id="Vector_55" d="M61.0605 207.154V222.724" stroke="#ED1C24" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<g id="windshield-rear">
+<path id="Vector_56" d="M92.668 79.8623H103.409C103.409 79.8623 147.784 102.171 151.672 104.038C155.561 105.905 153.697 107.967 151.672 107.967" stroke="#ED1C24" stroke-miterlimit="10"/>
+<path id="Vector_57" d="M92.668 236.785H103.409C103.409 236.785 147.784 214.476 151.672 212.609C155.561 210.742 153.697 208.68 151.672 208.68" stroke="#ED1C24" stroke-miterlimit="10"/>
+<path id="Vector_58" d="M158.056 110.435C158.056 110.435 152.855 125.177 152.855 158.315" stroke="#ED1C24" stroke-miterlimit="10"/>
+<path id="Vector_59" d="M151.673 107.967L103.799 102.771C103.799 102.771 91.6646 116.053 91.6646 158.315" stroke="#ED1C24" stroke-miterlimit="10"/>
+<path id="Vector_60" d="M151.673 208.68L103.799 213.875C103.799 213.875 91.6646 200.594 91.6646 158.332" stroke="#ED1C24" stroke-miterlimit="10"/>
+<path id="Vector_61" d="M158.056 206.196C158.056 206.196 152.855 191.453 152.855 158.315" stroke="#ED1C24" stroke-miterlimit="10"/>
+</g>
+<g id="windshield-front">
+<path id="Vector_27" d="M285.331 108.681C285.331 108.681 290.127 121.897 290.127 158.315" stroke="#ED1C24" stroke-miterlimit="10"/>
+<path id="Vector_28" d="M290.451 106.782L282.594 102.625C282.594 102.625 323.145 84.0674 332.331 76.2578H348.905" stroke="#ED1C24" stroke-miterlimit="10"/>
+<path id="Vector_29" d="M290.45 106.782L338.243 93.9067C338.243 93.9067 354.12 101.31 354.12 158.316" stroke="#ED1C24" stroke-miterlimit="10"/>
+<path id="Vector_30" d="M285.331 207.949C285.331 207.949 290.127 194.733 290.127 158.315" stroke="#ED1C24" stroke-miterlimit="10"/>
+<path id="Vector_31" d="M290.451 209.849L282.594 214.006C282.594 214.006 323.145 232.564 332.331 240.373H348.905" stroke="#ED1C24" stroke-miterlimit="10"/>
+<path id="Vector_32" d="M290.45 209.849L338.243 222.724C338.243 222.724 354.12 215.321 354.12 158.315" stroke="#ED1C24" stroke-miterlimit="10"/>
+</g>
+<g id="rare-bumper" (click)="togglePart($event.currentTarget, 'rare-bumper')">
+<path id="Vector_46" d="M78.9624 51.7737H127.841C127.841 51.7737 131.097 49.874 134.759 49.874" stroke="#ED1C24" stroke-miterlimit="10"/>
+<path id="Vector_47" d="M78.9624 264.857H127.841C127.841 264.857 131.097 266.757 134.759 266.757" stroke="#ED1C24" stroke-miterlimit="10"/>
+<path id="Vector_48" d="M47.6613 158.316V88.7275H35.0569L29.7591 92.3157H22.5982C20.2653 92.3157 18.71 92.9327 18.71 96.6833C18.71 100.434 18.872 101.44 23.3759 104.753V130.536H25.563V158.316" stroke="#ED1C24" stroke-linecap="round" stroke-linejoin="round"/>
+<path id="Vector_49" d="M47.6613 158.315V227.904H35.0569L29.7591 224.315H22.5982C20.2653 224.315 18.71 223.698 18.71 219.948C18.71 216.197 18.872 215.191 23.3759 211.879V186.096H25.563V158.315" stroke="#ED1C24" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<g id="rare-bumper_2">
+<path id="Vector_62" d="M103.798 102.771L83.2546 105.402C83.2546 105.402 78.9775 125.876 78.9775 158.315" stroke="#ED1C24" stroke-miterlimit="10"/>
+<path id="Vector_63" d="M78.9616 158.315V93.9066H50.6745L47.6611 90.8867" stroke="#ED1C24" stroke-miterlimit="10"/>
+<path id="Vector_64" d="M47.6611 118.521C47.6611 118.212 53.1209 113.065 53.1209 113.065L61.0594 111.815V109.477L78.9616 104.752" stroke="#ED1C24" stroke-linecap="round" stroke-linejoin="round"/>
+<path id="Vector_65" d="M53.1211 113.065V93.9067" stroke="#ED1C24" stroke-linecap="round" stroke-linejoin="round"/>
+<path id="Vector_66" d="M70.7167 158.315V137.988C70.7167 136.721 69.6961 135.682 68.4162 135.682H63.7827C61.2391 135.682 59.1978 137.744 59.1978 140.277V158.315" stroke="#ED1C24" stroke-linecap="round" stroke-linejoin="round"/>
+<path id="Vector_67" d="M103.798 213.875L83.2546 211.245C83.2546 211.245 78.9775 190.771 78.9775 158.332" stroke="#ED1C24" stroke-miterlimit="10"/>
+<path id="Vector_68" d="M78.9616 158.315V222.724H50.6745L47.6611 225.744" stroke="#ED1C24" stroke-miterlimit="10"/>
+<path id="Vector_69" d="M47.6611 198.11C47.6611 198.419 53.1209 203.566 53.1209 203.566L61.0594 204.816V207.154L78.9616 211.879" stroke="#ED1C24" stroke-linecap="round" stroke-linejoin="round"/>
+<path id="Vector_70" d="M53.1211 203.565V222.724" stroke="#ED1C24" stroke-linecap="round" stroke-linejoin="round"/>
+<path id="Vector_71" d="M70.7167 158.315V178.643C70.7167 179.91 69.6961 180.949 68.4162 180.949H63.7827C61.2391 180.949 59.1978 178.887 59.1978 176.354V158.315" stroke="#ED1C24" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<g id="frontbumper" (click)="togglePart($event.currentTarget, 'frontbumper')">
+<path id="Vector_72" d="M415.83 49.3545H384.011" stroke="#ED1C24" stroke-miterlimit="10"/>
+<path id="Vector_73" d="M444.799 158.316C444.799 144.19 445.026 135.991 434.835 129.675C432.502 127.662 431.417 128.539 431.417 134.367V158.316" stroke="#ED1C24" stroke-miterlimit="10"/>
+<path id="Vector_74" d="M447.521 158.316V134.367H455.46" stroke="#ED1C24" stroke-miterlimit="10"/>
+<path id="Vector_75" d="M455.459 158.316V106.782C455.459 102.755 457.095 102.999 458.958 102.999C460.822 102.999 463.154 103.145 463.154 108.682V158.316" stroke="#ED1C24" stroke-miterlimit="10"/>
+<path id="Vector_76" d="M415.83 267.276H384.011" stroke="#ED1C24" stroke-miterlimit="10"/>
+<path id="Vector_77" d="M428.841 158.316V225.111H443.082V229.544H451.96C455.233 229.544 464.338 227.254 469.474 225.826C472.503 225.095 472.276 222.757 472.276 219.006V158.299" stroke="#ED1C24" stroke-miterlimit="10"/>
+<path id="Vector_78" d="M444.799 158.315C444.799 172.441 445.026 180.64 434.835 186.956C432.502 188.969 431.417 188.093 431.417 182.264V158.315" stroke="#ED1C24" stroke-miterlimit="10"/>
+<path id="Vector_79" d="M447.521 158.315V182.264H455.46" stroke="#ED1C24" stroke-miterlimit="10"/>
+<path id="Vector_80" d="M455.459 158.315V209.849C455.459 213.876 457.095 213.632 458.958 213.632C460.822 213.632 463.154 213.486 463.154 207.949V158.315" stroke="#ED1C24" stroke-miterlimit="10"/>
+<path id="Vector_81" d="M428.841 158.315V91.5199H443.082V87.0874H451.96C455.233 87.0874 464.338 89.3767 469.474 90.8055C472.503 91.5361 472.276 93.8741 472.276 97.6247V158.332" stroke="#ED1C24" stroke-miterlimit="10"/>
+</g>
+<g id="tyre-front-left" (click)="togglePart($event.currentTarget, 'tyre-front-left')">
+<path id="Vector_5_2" d="M367.973 50.897C381.859 50.897 393.117 39.6153 393.117 25.6985C393.117 11.7818 381.859 0.5 367.973 0.5C354.086 0.5 342.829 11.7818 342.829 25.6985C342.829 39.6153 354.086 50.897 367.973 50.897Z" stroke="#ED1C24" stroke-miterlimit="10"/>
+<path id="Vector_6" d="M367.973 42.5356C377.252 42.5356 384.774 34.9975 384.774 25.6987C384.774 16.4 377.252 8.86182 367.973 8.86182C358.695 8.86182 351.173 16.4 351.173 25.6987C351.173 34.9975 358.695 42.5356 367.973 42.5356Z" stroke="#ED1C24" stroke-miterlimit="10"/>
+<path id="Vector_7" d="M460.383 88.4839H490.615C494.422 88.4839 497.5 91.5688 497.5 95.3843V101.051C497.5 104.866 494.422 107.951 490.615 107.951H472.291" stroke="#ED1C24" stroke-miterlimit="10"/>
+</g>
+<g id="tyre-front-right" (click)="togglePart($event.currentTarget, 'tyre-front-right')">
+<path id="Vector_43" d="M367.973 316.131C381.859 316.131 393.117 304.849 393.117 290.932C393.117 277.016 381.859 265.734 367.973 265.734C354.086 265.734 342.829 277.016 342.829 290.932C342.829 304.849 354.086 316.131 367.973 316.131Z" stroke="#ED1C24" stroke-miterlimit="10"/>
+<path id="Vector_44" d="M367.973 307.769C377.252 307.769 384.774 300.231 384.774 290.933C384.774 281.634 377.252 274.096 367.973 274.096C358.695 274.096 351.173 281.634 351.173 290.933C351.173 300.231 358.695 307.769 367.973 307.769Z" stroke="#ED1C24" stroke-miterlimit="10"/>
+<path id="Vector_45" d="M460.383 228.147H490.615C494.422 228.147 497.5 225.062 497.5 221.247V215.581C497.5 211.765 494.422 208.68 490.615 208.68H472.291" stroke="#ED1C24" stroke-miterlimit="10"/>
+</g>
+<g id="tyre-rear-left" (click)="togglePart($event.currentTarget, 'tyre-rear-left')">
+<path id="Vector_8" d="M150.651 50.897C164.538 50.897 175.795 39.6153 175.795 25.6985C175.795 11.7818 164.538 0.5 150.651 0.5C136.764 0.5 125.507 11.7818 125.507 25.6985C125.507 39.6153 136.764 50.897 150.651 50.897Z" stroke="#ED1C24" stroke-miterlimit="10"/>
+<path id="Vector_9" d="M150.652 42.5356C159.93 42.5356 167.452 34.9975 167.452 25.6987C167.452 16.4 159.93 8.86182 150.652 8.86182C141.373 8.86182 133.851 16.4 133.851 25.6987C133.851 34.9975 141.373 42.5356 150.652 42.5356Z" stroke="#ED1C24" stroke-miterlimit="10"/>
+<path id="Vector_10" d="M23.3921 106.668H5.63574C2.80055 106.668 0.5 104.363 0.5 101.521V93.8578C0.5 91.0165 2.80055 88.7109 5.63574 88.7109H35.0569" stroke="#ED1C24" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<g id="tyre-rare-right" (click)="togglePart($event.currentTarget, 'tyre-rare-right')">
+<path id="Vector_82" d="M150.651 316.131C164.538 316.131 175.795 304.849 175.795 290.932C175.795 277.016 164.538 265.734 150.651 265.734C136.764 265.734 125.507 277.016 125.507 290.932C125.507 304.849 136.764 316.131 150.651 316.131Z" stroke="#ED1C24" stroke-miterlimit="10"/>
+<path id="Vector_83" d="M150.652 307.769C159.93 307.769 167.452 300.231 167.452 290.933C167.452 281.634 159.93 274.096 150.652 274.096C141.373 274.096 133.851 281.634 133.851 290.933C133.851 300.231 141.373 307.769 150.652 307.769Z" stroke="#ED1C24" stroke-miterlimit="10"/>
+<path id="Vector_84" d="M23.3921 209.962H5.63574C2.80055 209.962 0.5 212.268 0.5 215.109V222.773C0.5 225.614 2.80055 227.92 5.63574 227.92H35.0569" stroke="#ED1C24" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+</g>
+</g>
+</g>
+</g>
+</g>
+</g>
+</g>
+</g>
+</g>
+</g>
+<defs>
+<clipPath id="clip0_1_3">
+<rect width="498" height="317" fill="white"/>
+</clipPath>
+</defs>
+</svg>
+
+    </div>
+
+    <!-- Work Required -->
+    <label>WORK REQUIRED:</label>
+    <textarea formControlName="workRequired" rows="3"></textarea>
+
+    <!-- Tracking -->
+    <label>HAS THE TRACKING BEEN ADJUSTED?</label>
+    <select formControlName="tracking">
+      <option value="">Please Select</option>
+      <option>Yes</option>
+      <option>No</option>
+    </select>
+
+    <!-- Components -->
+    <label>ARE THERE ANY NEW COMPONENTS?</label>
+    <select formControlName="components">
+      <option value="">Please Select</option>
+      <option>Yes</option>
+      <option>No</option>
+    </select>
+
+    <!-- Notes -->
+    <label>NOTE:</label>
+    <textarea formControlName="notes"></textarea>
+
+    <button type="submit" class="submit-btn">SUBMIT</button>
+  </form>
+</div>

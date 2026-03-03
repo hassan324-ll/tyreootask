@@ -1,0 +1,47 @@
+<nav class="navbar">
+	<div class="brand">
+		<div class="logo-circle">
+			<img src="/tyreoo logo.png" alt="Tyreoo logo" class="logo-img">
+		</div>
+		
+	</div>
+
+	<div class="nav-actions">
+		<button class="icon-circle icon-undo" aria-label="undo">
+			<img src="/undo vector.png" alt="Undo" class="icon-img">
+		</button>
+
+		<button class="icon-circle icon-home" aria-label="home">
+			<img src="/home vector.png" alt="Home" class="icon-img">
+		</button>
+
+		<button class="icon-plain" aria-label="menu" (click)="toggleMenu()" style="margin-left: -9px; margin-top: 5px;">
+			<mat-icon *ngIf="!menuOpen" class="plain" aria-hidden="false">menu</mat-icon>
+			<mat-icon *ngIf="menuOpen" class="plain" aria-hidden="false">close</mat-icon>
+		</button>
+	</div>
+
+		
+</nav>
+
+<!-- Dropdown panel placed under the header -->
+<div class="dropdown-panel" [class.open]="menuOpen" role="dialog" aria-hidden="{{!menuOpen}}">
+	<div class="panel-left">
+		<ul class="menu-list" style="font-style: italic;">
+			<li class="menu-item">BOOK A JOB </li>
+			<li class="menu-item active">CURRENT BOOKINGS</li>
+			<li class="menu-item">COMPLETED BOOKINGS</li>
+			<li class="menu-item">FEEDBACK</li>
+			<li class="menu-item">COMPLIANCE</li>
+			<li class="menu-item">OUR SERVICE</li>
+			<li class="menu-item">OUR WEBSITE</li>
+		</ul>
+	</div>
+
+	
+</div>
+
+<!-- Backdrop dims the page content when menu is open -->
+<div class="backdrop" [class.show]="menuOpen" (click)="closeMenu()"></div>
+<!-- </nav> -->
+
